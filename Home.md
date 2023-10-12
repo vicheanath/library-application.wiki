@@ -1,6 +1,6 @@
 Dear Professor 
 
-I am from Group 1 including members:
+Group 1 members:
 - Collin Arnold Kabwama
 - Nasanbuyan Otgonbaatar
 - Vichea Nath
